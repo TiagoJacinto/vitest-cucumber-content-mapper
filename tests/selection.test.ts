@@ -1,6 +1,6 @@
 import { afterAll, expect, it } from 'vitest';
 import { feature } from './runtime-assets/selection.feature';
-import { Bdd, loadFeatureFromText, defineStep } from 'vitest-cucumber-context-mapper/bdd';
+import { Bdd, loadFeatureFromText, defineStep } from 'vitest-cucumber-content-mapper/bdd';
 import { z } from 'zod';
 const seen: string[] = [];
 const value = Bdd.state(z.string());

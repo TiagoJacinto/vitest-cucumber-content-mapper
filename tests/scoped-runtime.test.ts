@@ -1,6 +1,6 @@
 import { afterAll, expect } from 'vitest';
 import { z } from 'zod';
-import { Bdd, defineStep } from 'vitest-cucumber-context-mapper/bdd';
+import { Bdd, defineStep } from 'vitest-cucumber-content-mapper/bdd';
 import { feature } from './runtime-assets/shopping.feature';
 let baskets = 0;
 const executed: string[] = [];

@@ -1,10 +1,10 @@
 {
-  "name": "vitest-cucumber-context-mapper",
+  "name": "vitest-cucumber-content-mapper",
   "version": "0.3.0",
   "description": "Type-safe Gherkin scenarios for Vitest with functions, generators and Standard Schema",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TiagoJacinto/vitest-cucumber-context-mapper.git"
+    "url": "git+https://github.com/TiagoJacinto/vitest-cucumber-content-mapper.git"
   },
   "type": "module",
   "publishConfig": {

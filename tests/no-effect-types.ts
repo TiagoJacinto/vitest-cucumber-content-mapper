@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { Bdd } from 'vitest-cucumber-context-mapper/bdd';
+import { Bdd } from 'vitest-cucumber-content-mapper/bdd';
 import { feature } from './runtime-assets/compiler.feature';
 const number = Bdd.state(z.coerce.number());
 const context = Bdd.state(z.object({ total: z.number() }));

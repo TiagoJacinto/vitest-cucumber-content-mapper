@@ -9,7 +9,7 @@ Callbacks and generators use Standard Schema captures without an Effect dependen
 
 ```ts
 import { expect } from 'vitest';
-import { Bdd } from 'vitest-cucumber-context-mapper/bdd';
+import { Bdd } from 'vitest-cucumber-content-mapper/bdd';
 import { feature } from './checkout.feature';
 
 const Total = Bdd.number();
@@ -36,7 +36,7 @@ mappers enabled. The pinned experimental TypeScript build is
 `7.1.0-dev.20261023.1`.
 
 ```sh
-npm install vitest-cucumber-context-mapper
+npm install vitest-cucumber-content-mapper
 npm install -D vite vitest typescript@7.1.0-dev.20261023.1
 ```
 
@@ -50,7 +50,7 @@ Register the published mapper in your `tsconfig.json`:
     "strict": true
   },
   "contentMappers": [
-    { "package": "vitest-cucumber-context-mapper", "extensions": [".feature"] }
+    { "package": "vitest-cucumber-content-mapper", "extensions": [".feature"] }
   ]
 }
 ```
@@ -59,7 +59,7 @@ Register the runtime transform in `vitest.config.ts`:
 
 ```ts
 import { defineConfig } from 'vitest/config';
-import { gherkinFeaturePlugin } from 'vitest-cucumber-context-mapper/vite';
+import { gherkinFeaturePlugin } from 'vitest-cucumber-content-mapper/vite';
 
 export default defineConfig({ plugins: [gherkinFeaturePlugin()] });
 ```
@@ -131,7 +131,7 @@ The plugin was tested with Oxlint **1.89.0**. Add the plugin to `.oxlintrc.json`
 
 ```json
 {
-  "jsPlugins": ["vitest-cucumber-context-mapper/oxlint"],
+  "jsPlugins": ["vitest-cucumber-content-mapper/oxlint"],
   "rules": {
     "gherkin-feature/valid-step-template": "error",
     "gherkin-feature/format-fluent-chain": "error"
@@ -171,7 +171,7 @@ overwritten. `gherkinFeaturePlugin({ generateTests: true })` also scaffolds exis
 features at startup and new files added to the development watcher. Feature edits
 are checked by the mapper; authored test implementations are preserved.
 
-`parseFeature` from `vitest-cucumber-context-mapper/gherkin` returns serializable
+`parseFeature` from `vitest-cucumber-content-mapper/gherkin` returns serializable
 metadata without importing Vitest, suitable for Astro content collections and
 other documentation tools. `loadFeatureFromText` supports runtime source strings;
 `defineFeature(document)` supports code-only schema definitions.

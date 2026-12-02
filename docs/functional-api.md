@@ -21,7 +21,7 @@ Test module:
 
 ```ts
 import { expect } from 'vitest';
-import { Bdd } from 'vitest-cucumber-context-mapper/bdd';
+import { Bdd } from 'vitest-cucumber-content-mapper/bdd';
 import { feature } from './shopping.feature';
 
 const Quantity = Bdd.int();
@@ -172,7 +172,7 @@ object directly for code-only definitions, including Rules, Backgrounds and outl
 rows. Use `as const satisfies FeatureSchema` to preserve literal step tuples.
 The metadata representation is documented in `mapper/generate.ts`.
 
-`parseFeature` from `vitest-cucumber-context-mapper/gherkin` returns serializable
+`parseFeature` from `vitest-cucumber-content-mapper/gherkin` returns serializable
 metadata without importing Vitest. Use this entry in Astro content collections,
 documentation generators or other applications. Descriptions, tags, scopes,
 Examples and raw inputs are retained.
