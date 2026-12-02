@@ -1,6 +1,6 @@
 // These contracts compile through the real .feature content mapper.
 import { z } from 'zod';
-import { Bdd } from 'vitest-cucumber-context-mapper/bdd';
+import { Bdd } from 'vitest-cucumber-content-mapper/bdd';
 import { feature } from './runtime-assets/compiler.feature';
 const start = feature.scenario('Buy an item');
 const afterGiven = start.given('the basket total is 12.5')(() => ({ total: 12.5 }));

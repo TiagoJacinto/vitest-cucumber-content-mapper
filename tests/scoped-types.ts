@@ -1,5 +1,5 @@
 import { feature } from './runtime-assets/shopping.feature';
-import { Bdd, defineStep } from 'vitest-cucumber-context-mapper/bdd';
+import { Bdd, defineStep } from 'vitest-cucumber-content-mapper/bdd';
 const root = feature
   .background()
     .given('an empty basket')(() => ({ basket: { count: 0 } }));

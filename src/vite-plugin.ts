@@ -28,7 +28,7 @@ export function gherkinFeaturePlugin(options: { readonly generateTests?: boolean
       if (!filePath.endsWith('.feature')) return null;
       const { schema, diagnostics } = generate(source);
       if (diagnostics.length) throw new Error(`Invalid Gherkin in ${filePath}:\n${diagnostics.map(problem => problem.messageText).join('\n')}`);
-      return `import { createFeature } from 'vitest-cucumber-context-mapper/bdd';
+      return `import { createFeature } from 'vitest-cucumber-content-mapper/bdd';
 export const feature = createFeature(JSON.parse(${JSON.stringify(JSON.stringify(schema))}));\n`;
     },
   };

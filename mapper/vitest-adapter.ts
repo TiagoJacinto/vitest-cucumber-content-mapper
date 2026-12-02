@@ -8,7 +8,7 @@ export function transformVitestFeature(source: string, positionEncoding: Positio
   return transformGenerated(source, {
     ...generation,
     segments: [...generation.segments, { text: `
-import type { Feature } from 'vitest-cucumber-context-mapper/bdd';
+import type { Feature } from 'vitest-cucumber-content-mapper/bdd';
 export declare const feature: Feature<typeof __feature>;
 ` }],
   }, positionEncoding);

@@ -1,5 +1,5 @@
 import { afterAll, expect } from 'vitest';
-import { defineFeature, type FeatureSchema } from 'vitest-cucumber-context-mapper/bdd';
+import { defineFeature, type FeatureSchema } from 'vitest-cucumber-content-mapper/bdd';
 const document = {
   name: 'Code-only outlines', language: 'en', tags: [], background: [], rules: {},
   order: [{ scenario: 'Values' }], scenarioOrder: ['Values'],

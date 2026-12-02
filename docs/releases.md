@@ -22,7 +22,7 @@ the npm browser login and any two-factor authentication prompts yourself.
 In the npm package settings, add a GitHub Actions trusted publisher with:
 
 - Organization or user: `TiagoJacinto`
-- Repository: `vitest-cucumber-context-mapper`
+- Repository: `vitest-cucumber-content-mapper`
 - Workflow filename: `release.yml`
 - Environment: leave empty
 - Allowed actions: enable direct `npm publish`
